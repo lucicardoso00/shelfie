@@ -1,0 +1,21 @@
+/*
+ * Ficheiro de entrada dos estilos — é importado uma vez, em main.jsx.
+ * A ordem importa: primeiro os tokens, depois a base, o layout e os componentes.
+ */
+
+@import url('tokens.css');
+@import url('fonts.css');
+@import url('base.css');
+@import url('layout.css');
+
+@import url('components/button.css');
+@import url('components/chip.css');
+@import url('components/panel.css');
+@import url('components/tag.css');
+@import url('components/empty-state.css');
+@import url('components/stat.css');
+@import url('components/toast.css');
+@import url('components/book-card.css');
+@import url('components/search.css');
+@import url('components/view.css');
+@import url('components/shelf-item.css');

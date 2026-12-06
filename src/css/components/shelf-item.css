@@ -1,0 +1,105 @@
+/*
+ * Um livro na estante: estado, nota em estrelas, comentário e o formulário de edição.
+ */
+
+/* Bloco com os detalhes dentro do cartão */
+.book-card__details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.book-card__note {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Estado de leitura: bolinha + texto ---------- */
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.status::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.status--want { color: var(--color-status-want); }
+.status--reading { color: var(--color-status-reading); }
+.status--read { color: var(--color-status-read); }
+
+/* ---------- Nota ---------- */
+
+/* Estrelas só para ler */
+.stars {
+  color: var(--color-accent);
+  letter-spacing: 2px;
+}
+
+/* Estrelas clicáveis no formulário */
+.rating {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.rating__star {
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  font-size: var(--heading-sm);
+  line-height: 1;
+  color: var(--color-border-hover);
+  transition: color var(--transition);
+}
+
+.rating__star:hover,
+.rating__star[aria-pressed="true"] {
+  color: var(--color-accent);
+}
+
+/* ---------- Campos do formulário ---------- */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.field__label {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.field__control {
+  width: 100%;
+  padding: var(--space-8) var(--space-12);
+  background: var(--color-surface-1);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  color: var(--color-text);
+  color-scheme: dark; /* menu do select e barra do textarea em modo escuro */
+  font: inherit;
+  font-size: var(--text-sm);
+}
+
+.field__control:hover {
+  border-color: var(--color-border-hover);
+}
+
+textarea.field__control {
+  resize: vertical;
+}

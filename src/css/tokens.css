@@ -1,0 +1,103 @@
+/*
+ * Design tokens — o mesmo sistema de design do FitFlow, com cores novas.
+ * Todas as cores, letras, tamanhos, cantos e sombras do Shelfie vivem aqui.
+ * Os componentes nunca usam valores soltos: usam estas variáveis.
+ * Para mudar o aspeto da app toda, basta mudar este ficheiro.
+ */
+
+:root {
+  /* ---------- Cores ---------- */
+
+  /* Superfícies escuras, da página de fundo até aos cartões */
+  --color-canvas: #0E1118;        /* fora da moldura de 1440px */
+  --color-base: #151A24;          /* fundo da app */
+  --color-surface-1: #1D2330;     /* painéis */
+  --color-surface-2: #262D3D;     /* cartões, chips, botões secundários */
+  --color-surface-hover: #313A4E;
+  --color-overlay: rgba(21, 26, 36, 0.9);  /* cartões a flutuar sobre imagens */
+  --color-scrim: rgba(0, 0, 0, 0.3);       /* escurece uma capa por baixo de um ícone */
+
+  --color-border: #3F4A60;        /* linhas finas */
+  --color-border-hover: #55627D;
+
+  /* Âmbar — ações principais, separador ativo, nota em estrelas */
+  --color-accent: #F5B84B;
+  --color-accent-hover: #E2A332;
+  --color-accent-edge: #FFD27A;
+  --color-accent-muted: rgba(245, 184, 75, 0.15);
+  --color-accent-glow: rgba(245, 184, 75, 0.35);
+  --color-on-accent: #151A24;     /* texto em cima do âmbar */
+
+  --color-text: #F4F1EA;          /* branco "papel" */
+  --color-text-secondary: #B3B9C6;
+  --color-text-muted: #A3AABA;
+
+  /* Estado de cada livro na estante */
+  --color-status-want: #7FB2FF;     /* Quero ler */
+  --color-status-reading: #F5B84B;  /* A ler */
+  --color-status-read: #4DAD72;     /* Lido */
+
+  --color-success: #4DAD72;
+  --color-warning: #E5B842;
+  --color-error: #FF5A5F;
+
+  /* ---------- Tipografia ---------- */
+
+  --font-heading: 'Space Grotesk', system-ui, sans-serif; /* títulos e números */
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  --text-2xs: 10px;  /* etiquetas */
+  --text-xs: 11px;   /* legendas */
+  --text-sm: 13px;
+  --text-md: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+
+  --heading-xs: 15px;   /* título de um cartão de livro */
+  --heading-sm: 22px;
+  --heading-md: 24px;   /* H3 — títulos de painel */
+  --heading-lg: 32px;   /* H2 */
+  --heading-xl: 40px;   /* H1 — título da página, números grandes */
+
+  /* ---------- Forma ---------- */
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-control: 8px;  /* botões, controlos segmentados */
+  --radius-card: 12px;    /* cartões, painéis */
+  --radius-pill: 9999px;
+
+  /* ---------- Espaçamento (grelha de 8px) ---------- */
+
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+
+  /* ---------- Layout ---------- */
+
+  --frame-width: 1440px;
+  --frame-padding: 80px;  /* margens laterais */
+  --gutter: 24px;
+
+  /* ---------- Tamanhos ---------- */
+
+  --control-height: 40px;        /* botões, tamanho M */
+  --control-height-large: 48px;  /* botões, tamanho L */
+  --control-height-small: 32px;  /* atalhos */
+  --chip-height: 40px;
+
+  /* ---------- Efeitos ---------- */
+
+  --shadow-card: 0 12px 28px rgba(0, 0, 0, 0.6);
+  --shadow-accent: 0 4px 12px var(--color-accent-glow);
+
+  --focus-ring: 2px solid var(--color-accent);
+  --transition: 0.15s ease;
+}

@@ -1,0 +1,53 @@
+/*
+ * Um "view" é um separador da app (Descobrir, A minha estante).
+ * Os separadores escondidos usam o atributo `hidden`, que o base.css já respeita.
+ */
+
+.view {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter);
+}
+
+/* Linha de botões no fundo de um cartão de livro */
+.book-card__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  margin-top: auto;
+  flex-wrap: wrap;
+}
+
+/* Os separadores do cabeçalho nunca partem o texto em duas linhas */
+.site-header .segmented__tab {
+  padding: 0 var(--space-16);
+  white-space: nowrap;
+}
+/* No telemóvel os números ficam mais pequenos para caberem os três lado a lado */
+@media (max-width: 48rem) {
+  .stat {
+    padding: var(--space-12) var(--space-16);
+  }
+
+  .stat__value {
+    font-size: var(--heading-md);
+  }
+}
+/* Filtros à esquerda, "Ordenar por" à direita (por baixo, no telemóvel) */
+.shelf-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-16);
+}
+
+.shelf-toolbar__sort {
+  min-width: 220px;
+}
+/* A pergunta "Apagar este livro?" ocupa a linha toda; os botões ficam por baixo */
+.book-card__confirm {
+  flex-basis: 100%;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
